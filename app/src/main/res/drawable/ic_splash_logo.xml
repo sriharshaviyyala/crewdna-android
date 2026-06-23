@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Film clapboard top -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,38 L78,38 L78,45 L30,45 Z" />
+    <!-- Clapboard stripes -->
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M34,38 L38,38 L36,45 L32,45 Z" />
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M44,38 L48,38 L46,45 L42,45 Z" />
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M54,38 L58,38 L56,45 L52,45 Z" />
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M64,38 L68,38 L66,45 L62,45 Z" />
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M74,38 L78,38 L76,45 L72,45 Z" />
+    <!-- Clapboard body -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,45 L78,45 L78,70 L30,70 Z"
+        android:strokeColor="#E85D04"
+        android:strokeWidth="2" />
+    <!-- DNA text hint -->
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M40,52 L46,52 L46,55 L44,58 L46,61 L46,64 L40,64 L40,61 L42,58 L40,55 Z" />
+    <path
+        android:fillColor="#E85D04"
+        android:pathData="M50,52 L56,52 L56,64 L50,64 Z M52,54 L52,62 L54,62 L54,54 Z" />
+</vector>

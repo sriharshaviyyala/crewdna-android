@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CrewDNA</string>
+    <string name="no_connection">No Connection</string>
+    <string name="retry">Retry</string>
+</resources>

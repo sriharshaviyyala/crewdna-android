@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="crewdna_bg">#1C1210</color>
+    <color name="crewdna_orange">#E85D04</color>
+    <color name="crewdna_chalk">#E8E4D9</color>
+    <color name="crewdna_magenta">#E1306C</color>
+    <color name="crewdna_electric">#0095F6</color>
+    <color name="crewdna_card">#2A1F19</color>
+    <color name="crewdna_ink_muted">#7A6E60</color>
+    <color name="splash_bg">#1C1210</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
